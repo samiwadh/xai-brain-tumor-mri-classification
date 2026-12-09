@@ -85,7 +85,7 @@ Glioma recall (0.75) is the weakest per-class metric; the dominant error is glio
 - Vision Transformer comparison
 - Domain-shift testing across different MRI sources
 - Clinical validation with radiologist review
-
+**Follow-up research:** [Accuracy Is Not Attention](https://github.com/samiwadh/accuracy-is-not-attention): confounders of Grad-CAM comparisons in medical imaging (4 datasets, ResNet50 + DenseNet121).
 ---
 ## Author
 **Abdul Sami **
